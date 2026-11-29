@@ -1,17 +1,17 @@
 # Bonjour, je suis Rania 👋
 
-Licenciée en systèmes informatiques - 17.5/20 mention Trés bien.
+Licenciée en systèmes informatiques - PFE: 17.5/20 mention Trés bien.
 Actuellement en Master Intelliegnce Artificielle.
 J'aime concevoir et construire des applications complètes, de la maquette à la base de données.
 
 ## 🛠️ Compétences
 
-**Langages** : Python, Java (Servlets, JSP), C
-**Web** : Flask, HTML/CSS, JavaEE, PHP
-**Mobile** : Android Studio
-**Bases de données** : MySQL, SQLite, MongoDB
-**Conception** : systèmes d'information, architecture MVC, maquettes Figma
-**Autres** : travail en équipe, Git
+- **Langages** : Python, Java (Servlets, JSP), C
+- **Web** : Flask, HTML/CSS, JavaEE, PHP
+- **Mobile** : Android Studio
+- **Bases de données** : MySQL, SQLite, MongoDB
+- **Conception** : systèmes d'information, architecture MVC, maquettes Figma
+- **Autres** : travail en équipe, Git
 
 ## 📂 Projets
 
