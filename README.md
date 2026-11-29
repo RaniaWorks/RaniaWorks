@@ -1,8 +1,8 @@
 # Bonjour, je suis Rania 👋
 
-Licenciée en systèmes informatiques - PFE: 17.5/20 mention Trés bien.
-Actuellement en Master Intelliegnce Artificielle.
-J'aime concevoir et construire des applications complètes, de la maquette à la base de données.
+- Licenciée en systèmes informatiques - PFE: 17.5/20 mention Trés bien.
+- Actuellement en Master Intelliegnce Artificielle.
+- J'aime concevoir et construire des applications complètes, de la maquette à la base de données.
 
 ## 🛠️ Compétences
 
